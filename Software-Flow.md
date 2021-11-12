@@ -77,7 +77,7 @@ In a single session, the JIFF portion of the WEB-MPC software will go through th
 
 * Because we are dealing with a JIFF-Restful extension server (not a regular base class server), the initialization request from a restful client instance will be accepted at the "poll" endpoint in the JIFF server restful extension file
 * This poll endpoint handles all communication from restful clients, and calls the appropriate handler based on the label of the message of the request
-* In the case of initialization, the handler is the `initializeParty()` handler that was covered in the "[Initialization](https://github.com/multiparty/web-mpc/wiki/_new#initialization)" section above, but this time it is for a submitter so the party_id is null
+* In the case of initialization, the handler is the `initializeParty()` handler that was covered in the "[Initialization](https://github.com/multiparty/web-mpc/wiki/Software-Flow#initialization)" section above, but this time it is for a submitter so the party_id is null
 
 #### Sharing
 
